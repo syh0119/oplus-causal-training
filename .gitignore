@@ -1,0 +1,46 @@
+# Local assets and runtime output
+weights/
+checkpoints/
+models/local/
+datasets/
+data/
+outputs/
+runs/
+wandb/
+*.onnx
+*.onnx.data
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.tflite
+*.bin
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.aac
+*.ogg
+*.opus
+*.stem.mp4
+*.npz
+*.npy
+*.zip
+*.tar
+*.tar.gz
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+kaggle.json
+
+# Python and notebooks
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
